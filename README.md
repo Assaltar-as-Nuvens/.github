@@ -1,4 +1,5 @@
-![Assaltar as Nuvens — antena sobre os telhados sob um céu lilás](<img width="1584" height="396" alt="capa" src="https://github.com/user-attachments/assets/688bb520-bef0-40fb-8a37-52c5411e2b25" />)
+<img width="1584" height="396" alt="capa" src="https://github.com/user-attachments/assets/92251c1c-1517-4321-92c4-41d6b4b058c8" />
+
 
 
 `CAMPINAS, SP`　/　`LABORATÓRIO HACKER INDEPENDENTE`
